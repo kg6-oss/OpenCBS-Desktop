@@ -13,3 +13,5 @@ icon32.png
 Src/SolutionInfo.cs
 packages/
 NuGet.exe
+config.bat
+node_modules
